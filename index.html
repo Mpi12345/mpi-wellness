@@ -3,131 +3,542 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#071c3c">
-  <meta name="description" content="Discover MPI Wellness indoor cycling bikes, designed to bring focused fitness and cycling-inspired training into your space.">
+  <meta name="theme-color" content="#071b35">
+  <meta name="description" content="Discover MPI Wellness indoor cycling bikes. Explore MPI Model 1 and MPI Wellness Premium Stages Bike.">
+  <meta property="og:title" content="MPI Wellness | Ride Strong. Live Well.">
+  <meta property="og:description" content="Explore indoor cycling bikes from MPI Wellness.">
+  <meta property="og:type" content="website">
   <title>MPI Wellness | Ride Strong. Live Well.</title>
+  <link rel="icon" type="image/webp" href="assets/mpi-wellness-logo.webp">
   <style>
-    :root{--navy:#071c3c;--blue:#123c75;--teal:#079c98;--green:#42b649;--ink:#15243a;--muted:#68758a;--paper:#f5f8fb;--white:#fff}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.55}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
-    header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid #e8edf3}
-    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand img{display:block;width:178px;height:auto}.links{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:650;color:#42516a}.links a:hover{color:var(--teal)}
-    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border-radius:7px;background:var(--teal);color:white;font-weight:750;font-size:14px;border:0;cursor:pointer;transition:.2s}.btn:hover{background:#087e7b;transform:translateY(-1px)}.btn.outline{background:transparent;color:var(--navy);border:1px solid #b9c7d7}.btn.outline:hover{background:#edf5f7}
-    .hero{background:radial-gradient(circle at 78% 28%,#174a78 0,#0b2a50 30%,#071c3c 70%);color:white;overflow:hidden;padding:88px 0 82px;position:relative}
-    .hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid rgba(255,255,255,.11);border-radius:50%;right:-90px;top:-160px;box-shadow:0 0 0 55px rgba(255,255,255,.025),0 0 0 110px rgba(255,255,255,.02)}
-    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:54px;position:relative;z-index:1}.eyebrow{color:#6fe0c8;text-transform:uppercase;letter-spacing:3px;font-size:11px;font-weight:800}.hero h1{font-size:clamp(42px,6vw,70px);line-height:1.02;letter-spacing:-2.8px;margin:18px 0}.hero h1 span{color:#4dd0b8}.hero p{color:#d2deeb;max-width:520px;font-size:17px;margin:0 0 28px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero .outline{color:white;border-color:#68809c}.hero-photo{position:relative}.hero-photo img{width:100%;height:390px;object-fit:cover;border-radius:16px;box-shadow:0 25px 70px #0006;border:1px solid #ffffff26}.photo-tag{position:absolute;bottom:18px;left:18px;background:#071c3ce8;color:white;padding:10px 14px;border-radius:7px;font-size:12px;font-weight:700;letter-spacing:.4px}
-    section{padding:82px 0}.section-head{max-width:650px;margin-bottom:34px}.kicker{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--teal);font-weight:850}.section-head h2{font-size:clamp(30px,4vw,44px);letter-spacing:-1.5px;line-height:1.1;margin:10px 0 12px;color:var(--navy)}.section-head p{color:var(--muted);margin:0}
-    .products{background:var(--paper)}.product-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.product{background:white;border:1px solid #e5ebf1;border-radius:13px;overflow:hidden;box-shadow:0 8px 30px #0a25400a}.product img{width:100%;height:290px;object-fit:cover;display:block;background:#e9edf2}.product-body{padding:25px}.pill{display:inline-block;background:#e7f6f3;color:#087d79;border-radius:30px;padding:5px 10px;font-size:10px;font-weight:850;letter-spacing:1px;text-transform:uppercase}.product h3{font-size:25px;color:var(--navy);margin:12px 0 8px;letter-spacing:-.7px}.price{font-size:24px;font-weight:850;color:var(--teal);margin:0 0 10px}.product p{color:var(--muted);margin:0 0 20px}.product-actions{display:flex;gap:10px;flex-wrap:wrap}
-    .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.gallery-grid img{width:100%;height:190px;object-fit:cover;border-radius:8px;background:#edf1f5}.gallery-grid img:first-child{grid-column:span 2}
-    .promise{background:linear-gradient(120deg,#071c3c,#103e65);color:white}.promise-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.promise h2{font-size:clamp(30px,4vw,43px);line-height:1.12;letter-spacing:-1.4px;margin:10px 0 14px}.promise p{color:#c7d7e6}.promise-list{display:grid;grid-template-columns:1fr 1fr;gap:13px}.promise-item{padding:18px;border:1px solid #ffffff25;border-radius:9px;background:#ffffff09}.promise-item strong{display:block;font-size:14px}.promise-item span{font-size:12px;color:#b9cadd}
-    .contact{background:#f5f8fb}.contact-card{background:white;border:1px solid #e3eaf1;border-radius:14px;padding:34px;display:flex;align-items:center;justify-content:space-between;gap:24px}.contact-card h2{color:var(--navy);font-size:30px;letter-spacing:-1px;margin:0 0 6px}.contact-card p{margin:0;color:var(--muted)}
-    footer{background:#04152e;color:#c0cddd;padding:27px 0;font-size:12px}.foot{display:flex;justify-content:space-between;align-items:center;gap:20px}.foot img{width:130px;background:white;border-radius:4px;padding:3px}
-    @media(max-width:760px){.links{display:none}.nav{height:66px}.brand img{width:150px}.hero{padding:60px 0}.hero-grid,.promise-grid{grid-template-columns:1fr;gap:34px}.hero-photo img{height:270px}.product-grid{grid-template-columns:1fr}.product img{height:250px}.gallery-grid{grid-template-columns:repeat(2,1fr)}.gallery-grid img{height:140px}.contact-card{align-items:flex-start;flex-direction:column;padding:26px}.foot{flex-direction:column;align-items:flex-start}section{padding:62px 0}}
+    :root{
+      --navy:#071b35;--navy2:#0b2948;--teal:#05a79b;--teal2:#40ddc4;
+      --green:#43b649;--ink:#12243b;--muted:#66768a;--paper:#f4f8fa;
+      --line:#e1e9ef;--white:#fff;--gold:#e9a82b;--shadow:0 22px 70px rgba(4,28,51,.13);
+      --radius:22px;--max:1200px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:92px}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6;overflow-x:hidden}
+    img,video{max-width:100%;display:block}
+    a{color:inherit;text-decoration:none}
+    button,input,select,textarea{font:inherit}
+    button,a{-webkit-tap-highlight-color:transparent}
+    .container{width:min(var(--max),calc(100% - 44px));margin:auto}
+    .top-progress{position:fixed;inset:0 auto auto 0;height:3px;width:0;background:linear-gradient(90deg,var(--teal2),var(--green));z-index:1000}
+    .site-header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid rgba(13,42,70,.08)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .brand{display:flex;align-items:center;gap:10px;min-width:160px}
+    .brand img{width:154px;height:68px;object-fit:contain;background:#fff}
+    .nav-links{display:flex;align-items:center;gap:26px;color:#33475e;font-weight:720;font-size:13px}
+    .nav-links a{position:relative;padding:10px 0;transition:color .2s ease}
+    .nav-links a:after{content:"";position:absolute;left:0;bottom:3px;width:0;height:2px;background:var(--teal);transition:width .25s ease}
+    .nav-links a:hover{color:var(--teal)}.nav-links a:hover:after{width:100%}
+    .nav-actions{display:flex;align-items:center;gap:10px}
+    .phone-pill{display:inline-flex;align-items:center;gap:8px;border:1px solid #dbe7ed;border-radius:999px;padding:9px 13px;color:var(--navy);font-size:12px;font-weight:800;white-space:nowrap}
+    .phone-pill svg{width:16px;height:16px;color:#159e62}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:10px;border:1px solid transparent;background:var(--teal);color:white;font-weight:800;font-size:13px;letter-spacing:.1px;cursor:pointer;transition:transform .22s ease,box-shadow .22s ease,background .22s ease,border-color .22s ease}
+    .btn:hover{transform:translateY(-3px);background:#058c84;box-shadow:0 12px 28px rgba(5,167,155,.22)}
+    .btn-outline{background:transparent;color:var(--navy);border-color:#cbd9e2}
+    .btn-outline:hover{background:#edf8f7;border-color:#8ddbd0;color:var(--navy);box-shadow:none}
+    .btn-dark{background:var(--navy);color:#fff}.btn-dark:hover{background:#123b60}
+    .menu-toggle{display:none;border:1px solid var(--line);background:#fff;border-radius:9px;width:44px;height:42px;color:var(--navy);font-size:22px;cursor:pointer}
+    .hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(ellipse at 78% 38%,rgba(12,116,126,.38),transparent 39%),radial-gradient(ellipse at 14% 14%,rgba(19,70,112,.45),transparent 38%),linear-gradient(122deg,#06162c 0%,#082744 56%,#063b4b 100%);padding:78px 0 74px}
+    .hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(93,234,216,.17);border-radius:50%;pointer-events:none}
+    .hero:before{width:640px;height:640px;right:-180px;top:-250px;box-shadow:0 0 0 45px rgba(93,234,216,.025),0 0 0 100px rgba(93,234,216,.02)}
+    .hero:after{width:430px;height:430px;left:-270px;bottom:-260px}
+    .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:.88fr 1.12fr;align-items:center;gap:50px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:11px;font-weight:850;letter-spacing:2.8px;text-transform:uppercase;color:#6cebd3}
+    .eyebrow:before{content:"";height:2px;width:25px;background:var(--teal2)}
+    .hero h1{font-size:clamp(46px,6vw,76px);line-height:.99;letter-spacing:-3.5px;margin:18px 0 20px;font-weight:900}
+    .hero h1 span{color:var(--teal2)}
+    .hero-copy{font-size:17px;line-height:1.7;color:#d1e2ed;max-width:510px;margin:0 0 28px}
+    .hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+    .hero .btn-outline{color:#fff;border-color:rgba(220,242,249,.42)}
+    .hero .btn-outline:hover{background:rgba(255,255,255,.1);border-color:#fff}
+    .hero-note{display:flex;align-items:center;gap:10px;margin-top:28px;color:#adc6d4;font-size:12px}
+    .hero-note strong{color:#fff}
+    .hero-note .dot{width:6px;height:6px;border-radius:50%;background:var(--teal2);box-shadow:0 0 12px var(--teal2)}
+    .hero-products{display:grid;grid-template-columns:1.05fr .95fr;gap:14px;align-items:stretch}
+    .hero-product{position:relative;min-width:0;border-radius:20px;overflow:hidden;background:rgba(255,255,255,.96);box-shadow:0 24px 65px rgba(0,0,0,.25);color:var(--navy);transition:transform .4s cubic-bezier(.2,.8,.2,1),box-shadow .4s ease}
+    .hero-product:hover{transform:translateY(-8px) rotate(-.4deg);box-shadow:0 30px 75px rgba(0,0,0,.35)}
+    .hero-product img{width:100%;height:270px;object-fit:cover;transition:transform .55s ease}
+    .hero-product:first-child img{object-position:center}
+    .hero-product:nth-child(2) img{object-position:center 52%}
+    .hero-product:hover img{transform:scale(1.045)}
+    .hero-product-info{padding:17px 18px 18px}
+    .hero-product-info small{color:var(--teal);font-size:10px;font-weight:900;letter-spacing:1.5px;text-transform:uppercase}
+    .hero-product-info h3{font-size:18px;line-height:1.25;margin:5px 0;color:var(--navy)}
+    .hero-product-info strong{font-size:22px;color:#087f79}
+    .hero-product-info .tag{position:absolute;top:14px;left:14px;background:rgba(5,25,45,.88);color:#fff;padding:7px 10px;border-radius:999px;font-size:10px;font-weight:850;letter-spacing:.8px}
+    .hero-strip{position:relative;z-index:2;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}
+    .strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding:18px 0}
+    .strip-item{display:flex;align-items:center;justify-content:center;gap:12px;padding:4px 18px;border-right:1px solid var(--line)}
+    .strip-item:last-child{border:0}
+    .strip-icon{width:36px;height:36px;display:grid;place-items:center;border-radius:11px;background:#e7f8f5;color:#078f87;font-size:20px;flex:0 0 auto}
+    .strip-item strong{display:block;color:var(--navy);font-size:12px;line-height:1.3}
+    .strip-item span{display:block;color:var(--muted);font-size:10px;line-height:1.4;margin-top:3px}
+    section{padding:88px 0}
+    .section-head{max-width:690px;margin:0 auto 38px;text-align:center}
+    .kicker{color:var(--teal);font-size:11px;font-weight:900;letter-spacing:2.7px;text-transform:uppercase}
+    .section-head h2{font-size:clamp(31px,4vw,48px);line-height:1.1;letter-spacing:-1.8px;color:var(--navy);margin:12px 0}
+    .section-head p{margin:0;color:var(--muted);font-size:15px}
+    .products{background:linear-gradient(180deg,#f5f9fb 0%,#fff 100%)}
+    .product-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    .product-card{background:#fff;border:1px solid #e0eaf0;border-radius:var(--radius);overflow:hidden;box-shadow:0 8px 28px rgba(8,39,68,.055);transition:transform .3s ease,box-shadow .3s ease}
+    .product-card:hover{transform:translateY(-7px);box-shadow:var(--shadow)}
+    .product-visual{position:relative;height:330px;background:radial-gradient(circle at 50% 40%,#fff 0,#f1f7f9 70%,#e8f0f4 100%);overflow:hidden}
+    .product-visual img{width:100%;height:100%;object-fit:contain;padding:18px 24px;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+    .product-card:hover .product-visual img{transform:scale(1.045)}
+    .product-card:nth-child(2) .product-visual img{object-fit:cover;padding:0;object-position:center 45%}
+    .product-ribbon{position:absolute;top:17px;left:17px;background:#e4f7f3;color:#087d75;font-size:10px;font-weight:900;letter-spacing:1.3px;text-transform:uppercase;padding:7px 11px;border-radius:999px}
+    .product-content{padding:26px 28px 28px}
+    .product-top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+    .product-top h3{font-size:25px;line-height:1.2;letter-spacing:-.8px;color:var(--navy);margin:0 0 7px}
+    .product-sub{color:var(--muted);font-size:13px}
+    .price{font-size:27px;font-weight:900;color:#078c80;white-space:nowrap;letter-spacing:-.8px}
+    .product-desc{margin:17px 0 14px;color:#53667a;font-size:14px;min-height:46px}
+    .product-points{display:flex;gap:9px 18px;flex-wrap:wrap;margin:0 0 22px;padding:0;list-style:none}
+    .product-points li{font-size:11px;color:#53667a;display:flex;align-items:center;gap:6px}
+    .tick{color:#1b9d69;font-weight:900;font-size:15px}
+    .product-actions{display:flex;gap:10px;flex-wrap:wrap}
+    .features{background:#071b35;color:#fff;position:relative;overflow:hidden}
+    .features:before{content:"";position:absolute;width:600px;height:600px;border:1px solid rgba(64,221,196,.12);border-radius:50%;right:-250px;top:-260px;box-shadow:0 0 0 50px rgba(64,221,196,.025),0 0 0 100px rgba(64,221,196,.02)}
+    .features .section-head h2{color:#fff}.features .section-head p{color:#bdd0df}
+    .feature-grid{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .feature-card{padding:24px 22px;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.11);border-radius:17px;transition:transform .25s ease,background .25s ease,border-color .25s ease}
+    .feature-card:hover{transform:translateY(-6px);background:rgba(255,255,255,.09);border-color:rgba(64,221,196,.5)}
+    .feature-symbol{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;background:rgba(64,221,196,.13);color:#65e8d2;font-size:22px;margin-bottom:17px}
+    .feature-card h3{font-size:15px;color:#fff;margin:0 0 8px}
+    .feature-card p{font-size:12px;line-height:1.7;color:#aec3d3;margin:0}
+    .videos{background:#f3f8fa}
+    .video-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .video-card{border-radius:18px;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 10px 30px rgba(4,34,55,.06);transition:transform .3s ease,box-shadow .3s ease}
+    .video-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+    .video-card video{width:100%;aspect-ratio:16/9;background:#061a31;object-fit:cover}
+    .video-info{padding:18px 19px 20px}
+    .video-info small{color:var(--teal);font-weight:900;letter-spacing:1.5px;font-size:9px;text-transform:uppercase}
+    .video-info h3{color:var(--navy);font-size:16px;margin:6px 0}
+    .video-info p{margin:0;color:var(--muted);font-size:12px;line-height:1.6}
+    .video-note{text-align:center;font-size:11px;color:#7a8a99;margin:19px auto 0;max-width:760px}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+    .about-visual{position:relative;border-radius:24px;overflow:hidden;background:var(--navy);min-height:410px}
+    .about-visual img{position:absolute;width:100%;height:100%;object-fit:cover;opacity:.82}
+    .about-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(3,19,37,.8),transparent 65%)}
+    .about-caption{position:absolute;z-index:1;left:28px;bottom:27px;color:#fff}
+    .about-caption strong{display:block;font-size:24px;letter-spacing:-.7px}
+    .about-caption span{font-size:12px;color:#c8d9e5}
+    .about-copy .kicker{text-align:left}
+    .about-copy h2{font-size:clamp(32px,4vw,46px);line-height:1.08;letter-spacing:-1.8px;color:var(--navy);margin:13px 0 18px}
+    .about-copy p{color:var(--muted);font-size:14px;margin:0 0 16px}
+    .about-points{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:25px 0}
+    .about-point{display:flex;align-items:center;gap:10px;font-size:12px;color:#3c5368;font-weight:750}
+    .about-point b{width:30px;height:30px;display:grid;place-items:center;border-radius:10px;background:#e4f7f3;color:#078d81}
+    .testimonials{background:#f4f8fa}
+    .testimonial-notice{margin:-16px auto 26px;max-width:820px;text-align:center;background:#fff8e8;border:1px solid #f1dfb4;border-radius:10px;padding:10px 14px;color:#775b1f;font-size:11px}
+    .testimonial-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .quote-card{background:#fff;border:1px solid var(--line);border-radius:17px;padding:24px;box-shadow:0 8px 25px rgba(5,34,55,.04)}
+    .quote-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+    .demo-badge{font-size:9px;letter-spacing:1px;text-transform:uppercase;font-weight:900;color:#9a6a19;background:#fff4db;padding:5px 8px;border-radius:99px}
+    .quote-mark{font-size:30px;line-height:1;color:var(--teal);font-weight:900}
+    .quote-card p{font-size:14px;color:#41576c;line-height:1.7;margin:0 0 16px}
+    .quote-card strong{display:block;font-size:12px;color:var(--navy)}
+    .quote-card small{font-size:10px;color:#8090a0}
+    .stars{color:var(--gold);font-size:13px;letter-spacing:2px}
+    .gallery-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:210px 210px;gap:14px}
+    .gallery-item{position:relative;overflow:hidden;border-radius:16px;background:#eaf0f3;cursor:pointer}
+    .gallery-item:first-child{grid-row:span 2}
+    .gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .55s ease,filter .35s ease}
+    .gallery-item:hover img{transform:scale(1.07);filter:saturate(1.08)}
+    .gallery-label{position:absolute;left:12px;bottom:12px;background:rgba(4,22,42,.82);color:white;border-radius:7px;padding:7px 10px;font-size:10px;font-weight:800}
+    .contact{background:radial-gradient(ellipse at 95% 0,rgba(64,221,196,.15),transparent 40%),linear-gradient(122deg,#071b35,#0a3b53);color:white;position:relative;overflow:hidden}
+    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+    .contact-copy .kicker{color:#65e8d2}
+    .contact-copy h2{font-size:clamp(34px,4vw,49px);line-height:1.05;letter-spacing:-1.8px;margin:13px 0 16px}
+    .contact-copy p{font-size:14px;color:#bfd0dd;max-width:460px}
+    .contact-details{display:flex;flex-direction:column;gap:12px;margin:25px 0}
+    .contact-detail{display:flex;align-items:center;gap:11px;color:#e7f2f7;font-size:13px;font-weight:700}
+    .contact-detail .ico{width:34px;height:34px;border-radius:10px;background:rgba(64,221,196,.13);color:#66ead4;display:grid;place-items:center}
+    .contact-panel{background:#fff;color:var(--ink);padding:29px;border-radius:21px;box-shadow:0 20px 70px rgba(0,0,0,.2)}
+    .contact-panel h3{margin:0 0 5px;color:var(--navy);font-size:22px;letter-spacing:-.6px}
+    .contact-panel>p{margin:0 0 20px;color:var(--muted);font-size:12px}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+    .field{display:flex;flex-direction:column;gap:6px}
+    .field.full{grid-column:1/-1}
+    .field label{font-size:10px;font-weight:850;color:#5b6b7c;letter-spacing:.5px}
+    .field input,.field select,.field textarea{width:100%;padding:12px 13px;border:1px solid #dce5eb;border-radius:9px;outline:none;background:#fbfdfe;color:var(--ink);font-size:12px;transition:border-color .2s ease,box-shadow .2s ease}
+    .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(5,167,155,.1)}
+    .field textarea{min-height:90px;resize:vertical}
+    .form-hint{font-size:10px;color:#8795a3;margin:12px 0 0}
+    .footer{background:#041326;color:#b9c9d5;padding:27px 0}
+    .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .footer img{width:132px;height:70px;object-fit:contain;background:#fff;border-radius:7px;padding:4px}
+    .footer-copy{font-size:11px}.footer-links{display:flex;gap:16px;flex-wrap:wrap;font-size:11px}
+    .footer-links a:hover{color:#64e7d2}
+    .whatsapp-float{position:fixed;right:20px;bottom:20px;z-index:90;display:flex;align-items:center;gap:9px;padding:12px 16px;border-radius:999px;background:#159e62;color:white;font-size:12px;font-weight:900;box-shadow:0 12px 32px rgba(21,158,98,.32);transition:transform .2s ease}
+    .whatsapp-float:hover{transform:translateY(-4px)}
+    .whatsapp-float svg{width:17px;height:17px}
+    .lightbox{position:fixed;inset:0;background:rgba(2,11,22,.92);z-index:300;display:none;align-items:center;justify-content:center;padding:24px}
+    .lightbox.open{display:flex}.lightbox img{max-width:min(1100px,95vw);max-height:85vh;border-radius:12px;object-fit:contain}
+    .lightbox button{position:absolute;top:22px;right:24px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.12);color:white;width:44px;height:44px;border-radius:50%;font-size:23px;cursor:pointer}
+    [data-reveal]{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1)}
+    [data-reveal].revealed{opacity:1;transform:translateY(0)}
+    .delay-1{transition-delay:.08s}.delay-2{transition-delay:.16s}.delay-3{transition-delay:.24s}
+    @media(max-width:980px){
+      .nav-links{gap:15px}.phone-pill{display:none}
+      .hero-grid{grid-template-columns:1fr;gap:34px}.hero-copy{max-width:680px}
+      .hero-products{max-width:800px}.hero-product img{height:245px}
+      .feature-grid{grid-template-columns:repeat(2,1fr)}
+      .about-grid{gap:28px}
+      .contact-grid{gap:28px}
+    }
+    @media(max-width:700px){
+      .container{width:min(var(--max),calc(100% - 30px))}
+      .nav{height:68px}.brand{min-width:0}.brand img{width:125px;height:58px}
+      .menu-toggle{display:grid;place-items:center}.nav-actions>.btn{display:none}
+      .nav-links{display:none;position:absolute;left:0;right:0;top:68px;background:#fff;padding:14px 22px 20px;border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(4,23,42,.1);flex-direction:column;align-items:stretch;gap:4px}
+      .nav-links.open{display:flex}.nav-links a{padding:11px 5px}
+      .hero{padding:57px 0 50px}.hero-grid{gap:28px}.hero h1{font-size:49px;letter-spacing:-2.3px}.hero-copy{font-size:14px}
+      .hero-products{grid-template-columns:1fr 1fr;gap:10px}
+      .hero-product{border-radius:14px}.hero-product img{height:150px}
+      .hero-product-info{padding:12px}.hero-product-info h3{font-size:13px}.hero-product-info strong{font-size:17px}.hero-product-info small{font-size:8px}
+      .hero-product-info .tag{font-size:8px;padding:5px 7px;top:8px;left:8px}
+      .hero-note{font-size:10px;margin-top:20px}
+      .strip-grid{grid-template-columns:1fr 1fr;padding:8px 0}.strip-item{justify-content:flex-start;padding:11px 8px;border-right:0}.strip-icon{width:31px;height:31px;font-size:17px}
+      section{padding:64px 0}.section-head{margin-bottom:28px}.section-head h2{font-size:34px}
+      .product-grid{grid-template-columns:1fr;gap:17px}.product-visual{height:260px}.product-content{padding:20px}.product-top{display:block}.price{font-size:24px;margin-top:8px}.product-desc{min-height:0}
+      .feature-grid{grid-template-columns:1fr 1fr;gap:10px}.feature-card{padding:18px 15px}.feature-card h3{font-size:13px}.feature-card p{font-size:11px}
+      .video-grid{grid-template-columns:1fr;gap:14px}.video-card video{aspect-ratio:16/9}
+      .about-grid{grid-template-columns:1fr}.about-visual{min-height:300px;order:2}.about-copy h2{font-size:36px}
+      .testimonial-grid{grid-template-columns:1fr}.quote-card{padding:20px}
+      .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:180px 150px 150px;gap:9px}.gallery-item:first-child{grid-row:span 2}
+      .contact-grid{grid-template-columns:1fr}.contact-panel{padding:21px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}
+      .footer-inner{flex-direction:column;align-items:flex-start}.footer-links{gap:12px}
+      .whatsapp-float{right:12px;bottom:12px;padding:11px 13px}.whatsapp-float span{display:none}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}[data-reveal]{opacity:1;transform:none}}
   </style>
 </head>
 <body>
-<header>
-  <div class="wrap nav">
-    <a class="brand" href="#home" aria-label="MPI Wellness home"><img src="assets/mpi-wellness-logo.webp" alt="MPI Wellness"></a>
-    <nav class="links" aria-label="Main navigation">
-      <a href="#models">Our Bikes</a><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
-    </nav>
-    <a class="btn" href="#contact">Enquire Now</a>
+  <div class="top-progress" id="progress"></div>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="MPI Wellness home"><img src="assets/mpi-wellness-logo.webp" alt="MPI Wellness — Empowering Health, Enriching Lives"></a>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#models">Our Bikes</a><a href="#features">Why MPI</a><a href="#videos">Videos</a><a href="#gallery">Gallery</a><a href="#testimonials">Stories</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="phone-pill" href="https://wa.me/919588416631" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.7A8.5 8.5 0 1 1 20.5 11.5Z"/><path d="M8.8 8.4c.2-.5.5-.5.8-.5h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4-.1.6l-.5.6c-.2.2-.2.4 0 .7.5.8 1.2 1.5 2.1 2 .2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.5.7c.3.1.4.3.4.5 0 .4-.2 1.1-.7 1.5-.5.4-1.1.6-1.8.5-1.1-.2-2.4-.8-3.7-2-1.1-1-2-2.3-2.2-3.3-.2-.8 0-1.4.5-2.3Z"/></svg>
+          +91 95884 16631
+        </a>
+        <a class="btn" href="#contact">Enquire Now <span aria-hidden="true">→</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div data-reveal>
+          <div class="eyebrow">MPI Wellness · Indoor cycling</div>
+          <h1>Ride Strong.<br><span>Live Well.</span></h1>
+          <p class="hero-copy">Bring the energy of cycling into your everyday fitness routine. Explore the MPI Wellness indoor cycling range for homes, gyms and fitness spaces.</p>
+          <div class="hero-cta">
+            <a class="btn" href="#models">Explore Our Bikes <span aria-hidden="true">→</span></a>
+            <a class="btn btn-outline" href="#videos"><span aria-hidden="true">▶</span> Watch Product Videos</a>
+          </div>
+          <div class="hero-note"><span class="dot"></span><strong>Two models.</strong> One focus on everyday wellness.</div>
+        </div>
+        <div class="hero-products" data-reveal>
+          <a class="hero-product" href="#model1">
+            <span class="tag">MID-RANGE</span>
+            <img src="assets/mpi-model-1-studio.webp" alt="MPI Model 1 mid-range indoor spin bike">
+            <div class="hero-product-info"><small>MPI Model 1</small><h3>Mid-Range Spin Bike</h3><strong>₹1,00,000</strong></div>
+          </a>
+          <a class="hero-product" href="#premium">
+            <span class="tag">PREMIUM</span>
+            <img src="assets/mpi-premium-stages-real.webp" alt="MPI Wellness Premium Stages Bike">
+            <div class="hero-product-info"><small>MPI Wellness</small><h3>Premium Stages Bike</h3><strong>₹3,00,000</strong></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="hero-strip">
+      <div class="container strip-grid">
+        <div class="strip-item"><div class="strip-icon">↗</div><div><strong>Indoor cycling range</strong><span>Two bike options to explore</span></div></div>
+        <div class="strip-item"><div class="strip-icon">⌂</div><div><strong>For fitness spaces</strong><span>Explore home and studio use</span></div></div>
+        <div class="strip-item"><div class="strip-icon">◎</div><div><strong>Product information</strong><span>Ask our team for details</span></div></div>
+        <div class="strip-item"><div class="strip-icon">♡</div><div><strong>Wellness focused</strong><span>Make movement part of your day</span></div></div>
+      </div>
+    </div>
+
+    <section class="products" id="models">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="kicker">Our indoor cycling range</div>
+          <h2>Choose your ride.</h2>
+          <p>Two MPI Wellness models. Explore the product photos, compare the range and contact our team for detailed specifications and availability.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card" id="model1" data-reveal>
+            <div class="product-visual">
+              <span class="product-ribbon">Mid-range model</span>
+              <img src="assets/mpi-model-1-studio.webp" alt="MPI Model 1 black indoor spin bike with orange accents" loading="lazy">
+            </div>
+            <div class="product-content">
+              <div class="product-top"><div><h3>MPI Model 1</h3><div class="product-sub">Mid-Range Spin Bike</div></div><div class="price">₹1,00,000</div></div>
+              <p class="product-desc">An indoor cycling option for people and fitness spaces looking for a dedicated spin bike experience.</p>
+              <ul class="product-points">
+                <li><span class="tick">✓</span> Adjustable saddle</li>
+                <li><span class="tick">✓</span> Multi-grip handlebar</li>
+                <li><span class="tick">✓</span> Enclosed drive housing</li>
+              </ul>
+              <div class="product-actions">
+                <a class="btn" href="https://wa.me/919588416631?text=Hello%20MPI%20Wellness%2C%20I%20am%20interested%20in%20MPI%20Model%201%20priced%20at%20INR%201%2C00%2C000.%20Please%20share%20specifications%20and%20availability." target="_blank" rel="noopener">Enquire About Model 1 ↗</a>
+                <a class="btn btn-outline" href="#gallery">View Photos</a>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" id="premium" data-reveal>
+            <div class="product-visual">
+              <span class="product-ribbon">Premium model</span>
+              <img src="assets/mpi-premium-stages-real.webp" alt="MPI Wellness Premium Stages Bike with blue details" loading="lazy">
+            </div>
+            <div class="product-content">
+              <div class="product-top"><div><h3>MPI Wellness Premium Stages Bike</h3><div class="product-sub">Premium Indoor Cycling Bike</div></div><div class="price">₹3,00,000</div></div>
+              <p class="product-desc">A premium indoor cycling model for fitness spaces seeking a more elevated bike option.</p>
+              <ul class="product-points">
+                <li><span class="tick">✓</span> Sports-style handlebar</li>
+                <li><span class="tick">✓</span> Adjustable saddle</li>
+                <li><span class="tick">✓</span> Distinctive frame design</li>
+              </ul>
+              <div class="product-actions">
+                <a class="btn" href="https://wa.me/919588416631?text=Hello%20MPI%20Wellness%2C%20I%20am%20interested%20in%20the%20Premium%20Stages%20Bike%20priced%20at%20INR%203%2C00%2C000.%20Please%20share%20specifications%20and%20availability." target="_blank" rel="noopener">Enquire About Premium ↗</a>
+                <a class="btn btn-outline" href="#gallery">View Photos</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="kicker">The MPI Wellness approach</div>
+          <h2>Make room for movement.</h2>
+          <p>Explore the range, understand the visible product features and speak to our team about the right fit for your space.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card" data-reveal><div class="feature-symbol">⌁</div><h3>Indoor cycling</h3><p>A dedicated bike-based option for cycling-inspired exercise indoors.</p></article>
+          <article class="feature-card delay-1" data-reveal><div class="feature-symbol">↕</div><h3>Adjustable fit</h3><p>Visible adjustable saddle and handlebar components on the featured models.</p></article>
+          <article class="feature-card delay-2" data-reveal><div class="feature-symbol">⌂</div><h3>Flexible spaces</h3><p>Explore options for home fitness, gyms and dedicated studio environments.</p></article>
+          <article class="feature-card delay-3" data-reveal><div class="feature-symbol">✦</div><h3>Talk to our team</h3><p>Request exact technical specifications, product details and availability directly.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="videos" id="videos">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="kicker">See the range</div>
+          <h2>MPI Wellness video previews.</h2>
+          <p>Short animated product showcases to introduce the two models and the MPI Wellness range.</p>
+        </div>
+        <div class="video-grid">
+          <article class="video-card" data-reveal>
+            <video controls playsinline preload="metadata" poster="assets/mpi-model-1-studio.webp">
+              <source src="assets/videos/mpi-model-1-showcase.mp4" type="video/mp4">
+              Your browser does not support HTML video.
+            </video>
+            <div class="video-info"><small>Product showcase · Model 1</small><h3>Meet MPI Model 1</h3><p>A short animated introduction to the mid-range spin bike.</p></div>
+          </article>
+          <article class="video-card delay-1" data-reveal>
+            <video controls playsinline preload="metadata" poster="assets/mpi-premium-stages-real.webp">
+              <source src="assets/videos/mpi-premium-stages-showcase.mp4" type="video/mp4">
+              Your browser does not support HTML video.
+            </video>
+            <div class="video-info"><small>Product showcase · Premium</small><h3>Premium Stages Bike</h3><p>A visual introduction to the MPI Wellness premium model.</p></div>
+          </article>
+          <article class="video-card delay-2" data-reveal>
+            <video controls playsinline preload="metadata" poster="assets/mpi-model-1-studio.webp">
+              <source src="assets/videos/mpi-wellness-range-overview.mp4" type="video/mp4">
+              Your browser does not support HTML video.
+            </video>
+            <div class="video-info"><small>Brand preview · MPI Wellness</small><h3>Explore the MPI range</h3><p>A short overview of both indoor cycling models and their listed prices.</p></div>
+          </article>
+        </div>
+        <p class="video-note">These are animated promotional previews made from product photographs, not recorded riding or performance-test footage.</p>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div class="about-visual" data-reveal>
+          <img src="assets/gallery-premium-wide.webp" alt="MPI Wellness indoor cycling bike at the product workspace" loading="lazy">
+          <div class="about-caption"><strong>Empowering Health.</strong><span>Enriching Lives.</span></div>
+        </div>
+        <div class="about-copy" data-reveal>
+          <div class="kicker">About MPI Wellness</div>
+          <h2>Bring wellness into your everyday routine.</h2>
+          <p>MPI Wellness is focused on indoor cycling products that help make movement part of daily life. Our current range includes a mid-range spin bike and a premium Stages bike.</p>
+          <p>Whether you are exploring a bike for a home setup, a gym or a studio, our team can help you with product information and the next steps.</p>
+          <div class="about-points">
+            <div class="about-point"><b>01</b> Two indoor cycling models</div>
+            <div class="about-point"><b>02</b> Product-led enquiries</div>
+            <div class="about-point"><b>03</b> Clear price visibility</div>
+            <div class="about-point"><b>04</b> Direct WhatsApp contact</div>
+          </div>
+          <a class="btn btn-dark" href="#contact">Talk to MPI Wellness →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="kicker">Customer stories</div>
+          <h2>Experiences worth sharing.</h2>
+          <p>We look forward to featuring feedback from MPI Wellness customers as more riders and fitness spaces experience the range.</p>
+        </div>
+        <div class="testimonial-notice">Demo section: the sample statements below are illustrative website copy, not real customer reviews. Replace them with approved customer feedback before presenting them as testimonials.</div>
+        <div class="testimonial-grid">
+          <article class="quote-card" data-reveal><div class="quote-top"><span class="demo-badge">Illustrative sample</span><span class="quote-mark">“</span></div><p>“We were looking for an indoor cycling option for our fitness space. The MPI Wellness team helped us understand the models and pricing.”</p><strong>Sample gym enquiry</strong><small>Example text only · Not a verified review</small></article>
+          <article class="quote-card delay-1" data-reveal><div class="quote-top"><span class="demo-badge">Illustrative sample</span><span class="quote-mark">“</span></div><p>“Having two models to compare made it easier to shortlist an option for our planned training area.”</p><strong>Sample studio enquiry</strong><small>Example text only · Not a verified review</small></article>
+          <article class="quote-card delay-2" data-reveal><div class="quote-top"><span class="demo-badge">Illustrative sample</span><span class="quote-mark">“</span></div><p>“The product information and direct enquiry option helped us know what details to ask before making a decision.”</p><strong>Sample customer enquiry</strong><small>Example text only · Not a verified review</small></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="kicker">Product gallery</div>
+          <h2>A closer look at the bikes.</h2>
+          <p>Open any image to view it larger. Product visuals include the supplied bike photographs.</p>
+        </div>
+        <div class="gallery-grid">
+          <button class="gallery-item" data-image="assets/mpi-model-1-studio.webp" aria-label="Open MPI Model 1 studio image" data-reveal><img src="assets/mpi-model-1-studio.webp" alt="MPI Model 1 studio promotional photo" loading="lazy"><span class="gallery-label">MPI Model 1 · Studio visual</span></button>
+          <button class="gallery-item" data-image="assets/mpi-model-1-real.webp" aria-label="Open MPI Model 1 photo" data-reveal><img src="assets/mpi-model-1-real.webp" alt="MPI Model 1 supplied product photograph" loading="lazy"><span class="gallery-label">MPI Model 1 · Product photo</span></button>
+          <button class="gallery-item" data-image="assets/mpi-premium-stages-real.webp" aria-label="Open Premium Stages bike photo" data-reveal><img src="assets/mpi-premium-stages-real.webp" alt="MPI Premium Stages bike supplied product photograph" loading="lazy"><span class="gallery-label">Premium Stages · Product photo</span></button>
+          <button class="gallery-item" data-image="assets/gallery-model1-side.webp" aria-label="Open Model 1 alternate view" data-reveal><img src="assets/gallery-model1-side.webp" alt="MPI Model 1 alternate product view" loading="lazy"><span class="gallery-label">Model 1 · Side view</span></button>
+          <button class="gallery-item" data-image="assets/gallery-premium-side.webp" aria-label="Open Premium Stages alternate view" data-reveal><img src="assets/gallery-premium-side.webp" alt="Premium Stages alternate product view" loading="lazy"><span class="gallery-label">Premium Stages · Alternate view</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy" data-reveal>
+          <div class="kicker">Let's get moving</div>
+          <h2>Find the right MPI Wellness bike for your space.</h2>
+          <p>Share your details and the model you are interested in. Your enquiry will open directly in WhatsApp so you can send it to the MPI Wellness team.</p>
+          <div class="contact-details">
+            <div class="contact-detail"><span class="ico">☎</span> +91 95884 16631</div>
+            <div class="contact-detail"><span class="ico">✓</span> Ask for detailed specifications and availability</div>
+            <div class="contact-detail"><span class="ico">↗</span> Direct WhatsApp product enquiries</div>
+          </div>
+          <a class="btn" href="https://wa.me/919588416631" target="_blank" rel="noopener">Chat on WhatsApp ↗</a>
+        </div>
+        <div class="contact-panel" data-reveal>
+          <h3>Request product details</h3>
+          <p>Complete the form and continue in WhatsApp.</p>
+          <form id="enquiryForm">
+            <div class="form-grid">
+              <div class="field"><label for="name">YOUR NAME</label><input id="name" name="name" placeholder="Enter your name" required></div>
+              <div class="field"><label for="mobile">MOBILE NUMBER</label><input id="mobile" name="mobile" inputmode="tel" placeholder="Your mobile number" required></div>
+              <div class="field full"><label for="product">PRODUCT OF INTEREST</label><select id="product" name="product" required><option value="">Select a bike</option><option>MPI Model 1 — ₹1,00,000</option><option>MPI Wellness Premium Stages Bike — ₹3,00,000</option><option>Both models / Need guidance</option></select></div>
+              <div class="field full"><label for="message">MESSAGE (OPTIONAL)</label><textarea id="message" name="message" placeholder="Tell us about your enquiry or intended use"></textarea></div>
+              <div class="field full"><button class="btn" type="submit" style="width:100%">Continue to WhatsApp ↗</button></div>
+            </div>
+          </form>
+          <p class="form-hint">This form does not store your details. It prepares a WhatsApp message for you to review and send.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <img src="assets/mpi-wellness-logo.webp" alt="MPI Wellness logo">
+      <div class="footer-copy">© <span id="year"></span> MPI Wellness. All rights reserved.<br>Empowering Health. Enriching Lives.</div>
+      <nav class="footer-links" aria-label="Footer navigation"><a href="#home">Home</a><a href="#models">Our Bikes</a><a href="#videos">Videos</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/919588416631?text=Hello%20MPI%20Wellness%2C%20I%20would%20like%20to%20know%20more%20about%20your%20indoor%20cycling%20bikes." target="_blank" rel="noopener" aria-label="Chat with MPI Wellness on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.7A8.5 8.5 0 1 1 20.5 11.5Z"/><path d="M8.8 8.4c.2-.5.5-.5.8-.5h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4-.1.6l-.5.6c-.2.2-.2.4 0 .7.5.8 1.2 1.5 2.1 2 .2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.5.7c.3.1.4.3.4.5 0 .4-.2 1.1-.7 1.5-.5.4-1.1.6-1.8.5-1.1-.2-2.4-.8-3.7-2-1.1-1-2-2.3-2.2-3.3-.2-.8 0-1.4.5-2.3Z"/></svg>
+    <span>WhatsApp MPI Wellness</span>
+  </a>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Product image preview">
+    <button type="button" id="lightboxClose" aria-label="Close image">×</button>
+    <img id="lightboxImage" src="" alt="Expanded product photograph">
   </div>
-</header>
-<main>
-  <section class="hero" id="home">
-    <div class="wrap hero-grid">
-      <div>
-        <div class="eyebrow">MPI Wellness · Indoor Cycling</div>
-        <h1>Ride Strong.<br><span>Live Well.</span></h1>
-        <p>Bring the energy of cycling into your everyday fitness routine with MPI Wellness indoor cycling bikes.</p>
-        <div class="hero-actions"><a class="btn" href="#models">Explore Our Bikes</a><a class="btn outline" href="#contact">Request Details</a></div>
-      </div>
-      <div class="hero-photo">
-        <img src="assets/model-1-side-01.webp" alt="MPI Model 1 indoor spin bike">
-        <div class="photo-tag">BUILT FOR YOUR FITNESS JOURNEY</div>
-      </div>
-    </div>
-  </section>
 
-  <section class="products" id="models">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="kicker">Find your ride</div>
-        <h2>Two ways to move forward.</h2>
-        <p>Explore the MPI Wellness indoor cycling range. Choose the model that fits your training space and fitness goals.</p>
-      </div>
-      <div class="product-grid">
-        <article class="product">
-          <img src="assets/model-1-side-02.webp" alt="MPI Model 1 mid-range spin bike side view">
-          <div class="product-body">
-            <span class="pill">Mid-Range</span>
-            <h3>MPI Model 1</h3>
-            <div class="price">₹1,00,000</div>
-            <p>A practical indoor spin bike for everyday cycling workouts and home fitness routines.</p>
-            <div class="product-actions"><a class="btn" href="https://wa.me/919588416631?text=Hello%20MPI%20Wellness%2C%20I%20am%20interested%20in%20MPI%20Model%201.%20Please%20share%20more%20details." target="_blank" rel="noopener">Enquire About Model 1</a><a class="btn outline" href="#gallery">View Photos</a></div>
-          </div>
-        </article>
-        <article class="product">
-          <img src="assets/model-2-side.webp" alt="MPI Wellness Premium Stages Bike">
-          <div class="product-body">
-            <span class="pill">Premium</span>
-            <h3>MPI Wellness Premium Stages Bike</h3>
-            <div class="price">₹3,00,000</div>
-            <p>A premium indoor cycling bike for riders looking for a focused, performance-inspired training experience.</p>
-            <div class="product-actions"><a class="btn" href="https://wa.me/919588416631?text=Hello%20MPI%20Wellness%2C%20I%20am%20interested%20in%20the%20MPI%20Wellness%20Premium%20Stages%20Bike.%20Please%20share%20more%20details." target="_blank" rel="noopener">Enquire About Premium</a><a class="btn outline" href="#gallery">View Photos</a></div>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
 
-  <section id="about">
-    <div class="wrap promise-grid">
-      <div>
-        <div class="kicker">About MPI Wellness</div>
-        <h2>Empowering health. Enriching lives.</h2>
-        <p>MPI Wellness brings together fitness-focused products and a commitment to helping people make movement part of everyday life.</p>
-        <p>Explore our indoor cycling models and get in touch with our team for product information and enquiries.</p>
-      </div>
-      <div class="promise-list">
-        <div class="promise-item"><strong>Everyday Fitness</strong><span>Make regular movement part of your routine.</span></div>
-        <div class="promise-item"><strong>Indoor Cycling</strong><span>Enjoy a cycling-inspired workout indoors.</span></div>
-        <div class="promise-item"><strong>Two Models</strong><span>Mid-range and premium options.</span></div>
-        <div class="promise-item"><strong>Product Enquiries</strong><span>Connect with MPI Wellness for details.</span></div>
-      </div>
-    </div>
-  </section>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      menuToggle.textContent = isOpen ? '×' : '☰';
+    });
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.textContent = '☰';
+    }));
 
-  <section id="gallery">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="kicker">A closer look</div>
-        <h2>MPI Wellness bike gallery.</h2>
-        <p>Product photographs of MPI Model 1 and the MPI Wellness Premium Stages Bike.</p>
-      </div>
-      <div class="gallery-grid">
-        <img src="assets/model-1-angle.webp" alt="MPI Model 1 spin bike angled view" loading="lazy">
-        <img src="assets/model-1-side-01.webp" alt="MPI Model 1 spin bike side view" loading="lazy">
-        <img src="assets/model-2-front-angle.webp" alt="Premium Stages Bike front angle" loading="lazy">
-        <img src="assets/model-2-wide.webp" alt="Premium Stages Bike in showroom" loading="lazy">
-        <img src="assets/model-2-angle.webp" alt="Premium Stages Bike angled view" loading="lazy">
-      </div>
-    </div>
-  </section>
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.12});
+    document.querySelectorAll('[data-reveal]').forEach(el => revealObserver.observe(el));
 
-  <section class="contact" id="contact">
-    <div class="wrap">
-      <div class="contact-card">
-        <div><div class="kicker">Let's get moving</div><h2>Interested in an MPI Wellness bike?</h2><p>Contact our team for pricing, specifications and availability.</p></div>
-        <a class="btn" href="https://wa.me/919588416631?text=Hello%20MPI%20Wellness%2C%20I%20would%20like%20to%20enquire%20about%20your%20indoor%20cycling%20bikes." target="_blank" rel="noopener">WhatsApp: 95884 16631</a>
-      </div>
-      <p style="font-size:12px;color:#78869a;margin:12px 4px 0">WhatsApp enquiries: +91 95884 16631</p>
-    </div>
-  </section>
-</main>
-<footer><div class="wrap foot"><img src="assets/mpi-wellness-logo.webp" alt="MPI Wellness logo"><span>© <span id="year"></span> MPI Wellness. All rights reserved.</span><span>Empowering Health. Enriching Lives.</span></div></footer>
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+    const progress = document.getElementById('progress');
+    const updateProgress = () => {
+      const total = document.documentElement.scrollHeight - window.innerHeight;
+      progress.style.width = (total > 0 ? window.scrollY / total * 100 : 0) + '%';
+    };
+    window.addEventListener('scroll', updateProgress, {passive:true});
+    updateProgress();
+
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImage = document.getElementById('lightboxImage');
+    document.querySelectorAll('.gallery-item').forEach(item => item.addEventListener('click', () => {
+      lightboxImage.src = item.dataset.image;
+      lightbox.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }));
+    function closeLightbox(){
+      lightbox.classList.remove('open');
+      lightboxImage.src = '';
+      document.body.style.overflow = '';
+    }
+    document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+
+    document.getElementById('enquiryForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const mobile = document.getElementById('mobile').value.trim();
+      const product = document.getElementById('product').value;
+      const message = document.getElementById('message').value.trim();
+      if (!name || !mobile || !product) return;
+      const text = `Hello MPI Wellness,%0A%0AMy name is ${encodeURIComponent(name)}.%0AMobile: ${encodeURIComponent(mobile)}.%0AProduct of interest: ${encodeURIComponent(product)}.%0AMessage: ${encodeURIComponent(message || 'Please share more product details and availability.')}`;
+      window.open(`https://wa.me/919588416631?text=${text}`, '_blank', 'noopener');
+    });
+  </script>
 </body>
 </html>
