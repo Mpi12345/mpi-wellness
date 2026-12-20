@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071c3c">
+  <meta name="description" content="Discover MPI Wellness indoor cycling bikes, designed to bring focused fitness and cycling-inspired training into your space.">
+  <title>MPI Wellness | Ride Strong. Live Well.</title>
+  <style>
+    :root{--navy:#071c3c;--blue:#123c75;--teal:#079c98;--green:#42b649;--ink:#15243a;--muted:#68758a;--paper:#f5f8fb;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.55}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid #e8edf3}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand img{display:block;width:178px;height:auto}.links{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:650;color:#42516a}.links a:hover{color:var(--teal)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border-radius:7px;background:var(--teal);color:white;font-weight:750;font-size:14px;border:0;cursor:pointer;transition:.2s}.btn:hover{background:#087e7b;transform:translateY(-1px)}.btn.outline{background:transparent;color:var(--navy);border:1px solid #b9c7d7}.btn.outline:hover{background:#edf5f7}
+    .hero{background:radial-gradient(circle at 78% 28%,#174a78 0,#0b2a50 30%,#071c3c 70%);color:white;overflow:hidden;padding:88px 0 82px;position:relative}
+    .hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid rgba(255,255,255,.11);border-radius:50%;right:-90px;top:-160px;box-shadow:0 0 0 55px rgba(255,255,255,.025),0 0 0 110px rgba(255,255,255,.02)}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:54px;position:relative;z-index:1}.eyebrow{color:#6fe0c8;text-transform:uppercase;letter-spacing:3px;font-size:11px;font-weight:800}.hero h1{font-size:clamp(42px,6vw,70px);line-height:1.02;letter-spacing:-2.8px;margin:18px 0}.hero h1 span{color:#4dd0b8}.hero p{color:#d2deeb;max-width:520px;font-size:17px;margin:0 0 28px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero .outline{color:white;border-color:#68809c}.hero-photo{position:relative}.hero-photo img{width:100%;height:390px;object-fit:cover;border-radius:16px;box-shadow:0 25px 70px #0006;border:1px solid #ffffff26}.photo-tag{position:absolute;bottom:18px;left:18px;background:#071c3ce8;color:white;padding:10px 14px;border-radius:7px;font-size:12px;font-weight:700;letter-spacing:.4px}
+    section{padding:82px 0}.section-head{max-width:650px;margin-bottom:34px}.kicker{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--teal);font-weight:850}.section-head h2{font-size:clamp(30px,4vw,44px);letter-spacing:-1.5px;line-height:1.1;margin:10px 0 12px;color:var(--navy)}.section-head p{color:var(--muted);margin:0}
+    .products{background:var(--paper)}.product-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.product{background:white;border:1px solid #e5ebf1;border-radius:13px;overflow:hidden;box-shadow:0 8px 30px #0a25400a}.product img{width:100%;height:290px;object-fit:cover;display:block;background:#e9edf2}.product-body{padding:25px}.pill{display:inline-block;background:#e7f6f3;color:#087d79;border-radius:30px;padding:5px 10px;font-size:10px;font-weight:850;letter-spacing:1px;text-transform:uppercase}.product h3{font-size:25px;color:var(--navy);margin:12px 0 8px;letter-spacing:-.7px}.price{font-size:24px;font-weight:850;color:var(--teal);margin:0 0 10px}.product p{color:var(--muted);margin:0 0 20px}.product-actions{display:flex;gap:10px;flex-wrap:wrap}
+    .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.gallery-grid img{width:100%;height:190px;object-fit:cover;border-radius:8px;background:#edf1f5}.gallery-grid img:first-child{grid-column:span 2}
+    .promise{background:linear-gradient(120deg,#071c3c,#103e65);color:white}.promise-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.promise h2{font-size:clamp(30px,4vw,43px);line-height:1.12;letter-spacing:-1.4px;margin:10px 0 14px}.promise p{color:#c7d7e6}.promise-list{display:grid;grid-template-columns:1fr 1fr;gap:13px}.promise-item{padding:18px;border:1px solid #ffffff25;border-radius:9px;background:#ffffff09}.promise-item strong{display:block;font-size:14px}.promise-item span{font-size:12px;color:#b9cadd}
+    .contact{background:#f5f8fb}.contact-card{background:white;border:1px solid #e3eaf1;border-radius:14px;padding:34px;display:flex;align-items:center;justify-content:space-between;gap:24px}.contact-card h2{color:var(--navy);font-size:30px;letter-spacing:-1px;margin:0 0 6px}.contact-card p{margin:0;color:var(--muted)}
+    footer{background:#04152e;color:#c0cddd;padding:27px 0;font-size:12px}.foot{display:flex;justify-content:space-between;align-items:center;gap:20px}.foot img{width:130px;background:white;border-radius:4px;padding:3px}
+    @media(max-width:760px){.links{display:none}.nav{height:66px}.brand img{width:150px}.hero{padding:60px 0}.hero-grid,.promise-grid{grid-template-columns:1fr;gap:34px}.hero-photo img{height:270px}.product-grid{grid-template-columns:1fr}.product img{height:250px}.gallery-grid{grid-template-columns:repeat(2,1fr)}.gallery-grid img{height:140px}.contact-card{align-items:flex-start;flex-direction:column;padding:26px}.foot{flex-direction:column;align-items:flex-start}section{padding:62px 0}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home" aria-label="MPI Wellness home"><img src="assets/mpi-wellness-logo.webp" alt="MPI Wellness"></a>
+    <nav class="links" aria-label="Main navigation">
+      <a href="#models">Our Bikes</a><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="#contact">Enquire Now</a>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">MPI Wellness · Indoor Cycling</div>
+        <h1>Ride Strong.<br><span>Live Well.</span></h1>
+        <p>Bring the energy of cycling into your everyday fitness routine with MPI Wellness indoor cycling bikes.</p>
+        <div class="hero-actions"><a class="btn" href="#models">Explore Our Bikes</a><a class="btn outline" href="#contact">Request Details</a></div>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/model-1-side-01.webp" alt="MPI Model 1 indoor spin bike">
+        <div class="photo-tag">BUILT FOR YOUR FITNESS JOURNEY</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="products" id="models">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Find your ride</div>
+        <h2>Two ways to move forward.</h2>
+        <p>Explore the MPI Wellness indoor cycling range. Choose the model that fits your training space and fitness goals.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product">
+          <img src="assets/model-1-side-02.webp" alt="MPI Model 1 mid-range spin bike side view">
+          <div class="product-body">
+            <span class="pill">Mid-Range</span>
+            <h3>MPI Model 1</h3>
+            <div class="price">₹1,00,000</div>
+            <p>A practical indoor spin bike for everyday cycling workouts and home fitness routines.</p>
+            <div class="product-actions"><a class="btn" href="https://wa.me/919588416631?text=Hello%20MPI%20Wellness%2C%20I%20am%20interested%20in%20MPI%20Model%201.%20Please%20share%20more%20details." target="_blank" rel="noopener">Enquire About Model 1</a><a class="btn outline" href="#gallery">View Photos</a></div>
+          </div>
+        </article>
+        <article class="product">
+          <img src="assets/model-2-side.webp" alt="MPI Wellness Premium Stages Bike">
+          <div class="product-body">
+            <span class="pill">Premium</span>
+            <h3>MPI Wellness Premium Stages Bike</h3>
+            <div class="price">₹3,00,000</div>
+            <p>A premium indoor cycling bike for riders looking for a focused, performance-inspired training experience.</p>
+            <div class="product-actions"><a class="btn" href="https://wa.me/919588416631?text=Hello%20MPI%20Wellness%2C%20I%20am%20interested%20in%20the%20MPI%20Wellness%20Premium%20Stages%20Bike.%20Please%20share%20more%20details." target="_blank" rel="noopener">Enquire About Premium</a><a class="btn outline" href="#gallery">View Photos</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap promise-grid">
+      <div>
+        <div class="kicker">About MPI Wellness</div>
+        <h2>Empowering health. Enriching lives.</h2>
+        <p>MPI Wellness brings together fitness-focused products and a commitment to helping people make movement part of everyday life.</p>
+        <p>Explore our indoor cycling models and get in touch with our team for product information and enquiries.</p>
+      </div>
+      <div class="promise-list">
+        <div class="promise-item"><strong>Everyday Fitness</strong><span>Make regular movement part of your routine.</span></div>
+        <div class="promise-item"><strong>Indoor Cycling</strong><span>Enjoy a cycling-inspired workout indoors.</span></div>
+        <div class="promise-item"><strong>Two Models</strong><span>Mid-range and premium options.</span></div>
+        <div class="promise-item"><strong>Product Enquiries</strong><span>Connect with MPI Wellness for details.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">A closer look</div>
+        <h2>MPI Wellness bike gallery.</h2>
+        <p>Product photographs of MPI Model 1 and the MPI Wellness Premium Stages Bike.</p>
+      </div>
+      <div class="gallery-grid">
+        <img src="assets/model-1-angle.webp" alt="MPI Model 1 spin bike angled view" loading="lazy">
+        <img src="assets/model-1-side-01.webp" alt="MPI Model 1 spin bike side view" loading="lazy">
+        <img src="assets/model-2-front-angle.webp" alt="Premium Stages Bike front angle" loading="lazy">
+        <img src="assets/model-2-wide.webp" alt="Premium Stages Bike in showroom" loading="lazy">
+        <img src="assets/model-2-angle.webp" alt="Premium Stages Bike angled view" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="contact-card">
+        <div><div class="kicker">Let's get moving</div><h2>Interested in an MPI Wellness bike?</h2><p>Contact our team for pricing, specifications and availability.</p></div>
+        <a class="btn" href="https://wa.me/919588416631?text=Hello%20MPI%20Wellness%2C%20I%20would%20like%20to%20enquire%20about%20your%20indoor%20cycling%20bikes." target="_blank" rel="noopener">WhatsApp: 95884 16631</a>
+      </div>
+      <p style="font-size:12px;color:#78869a;margin:12px 4px 0">WhatsApp enquiries: +91 95884 16631</p>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><img src="assets/mpi-wellness-logo.webp" alt="MPI Wellness logo"><span>© <span id="year"></span> MPI Wellness. All rights reserved.</span><span>Empowering Health. Enriching Lives.</span></div></footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
